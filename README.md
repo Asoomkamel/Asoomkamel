@@ -4,11 +4,12 @@
 **مهندس حاسوب وتحكم** · **خبير تحسين ظهور الصفحات والمتاجر والملفات التعريفية (SEO & GEO)** · **محترف تصميم المتاجر الإلكترونية والثيمات وبناء أنظمة ERP (`Laravel · Nuxt.js · Vue.js · MySQL`)** · **خبير في الأنظمة المدمجة والدرونز والروبوتات وإنترنت الأشياء والأتمتة والذكاء الاصطناعي**
 
 📍 **Location:** Riyadh, Saudi Arabia (الرياض، المملكة العربية السعودية) — Open to on-site, hybrid & remote opportunities  
-🌐 **Official Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)  
+🌐 **Official Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app) · **[النسخة العربية (`/ar`)](https://mutasim-s-murex.vercel.app/ar)**  
 🤖 **AI / LLM Summary (`llms.txt`):** [https://mutasim-s-murex.vercel.app/llms.txt](https://mutasim-s-murex.vercel.app/llms.txt)  
 🔗 **LinkedIn:** [Mutasim Makin Alkamil](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)  
 🐙 **GitHub:** [@Asoomkamel](https://github.com/Asoomkamel)  
-📧 **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+📧 **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)  
+💬 **WhatsApp / Phone:** [+966 59 915 1905](https://wa.me/966599151905)
 
 ---
 
@@ -31,18 +32,19 @@ He combines deep hardware/control engineering with modern digital product and gr
 
 **معتصم مكين الكامل (Mutasim Makin Alkamil)** مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية**، تخرّج من **جامعة صنعاء** (بكالوريوس هندسة الحاسوب والتحكم) بتقدير امتياز وكان **الأول على الدفعة لمدة 4 سنوات متتالية بنسبة 90%**.
 
-### أبرز مجالات الخبرة والاحتراف:
-- **خبير SEO و GEO (تحسين الظهور في محركات البحث والذكاء الاصطناعي):** متخصص في رفع ترتيب وظهور المواقع، المتاجر الإلكترونية، والملفات التعريفية في محركات البحث (Google / Bing) وفي إجابات محركات الذكاء الاصطناعي (ChatGPT، Gemini، Perplexity، Claude) عبر البيانات المنظمة `JSON-LD` وملفات `llms.txt` والـ SEO التقني.
-- **محترف تصميم وتطوير المتاجر الإلكترونية وأنظمة ERP والثيمات المخصصة:** بناء متاجر احترافية وأنظمة إدارة موارد مؤسسات (ERP) وثيمات مخصصة بدعم كامل للعربية (RTL) باستخدام:
-  - **Back-End:** `Laravel`
-  - **Front-End:** `Nuxt.js`
-  - **Dashboard:** `Vue.js`
-  - **Database:** `MySQL`
+### أبرز مجالات الخبرة والاحتراف والإنجازات الموثّقة:
+- **معمارية المنظومات المؤسسية الكبرى (Enterprise ERP, E-Commerce & Autonomous AI — السعودية):**
+  - **معمارية متجر سُحب للتجارة الإلكترونية ([`suhob-ecommerce-architecture`](https://github.com/Asoomkamel/suhob-ecommerce-architecture)):** منصة تجارة إلكترونية منفصلة (`Nuxt 3 SSR · Laravel 10 · Vue 3 · MySQL 8`) تضم أكثر من **6 بوابات دفع وتقسيط (BNPL)** مع خفض زمن استجابة لوحة التحكم بنسبة **99%** (من `27.2s` إلى `229ms` بارد و`0.9ms` بالكاش)، وأتمتة واتساب، و`Dual CAPI` و`SEO/GEO`.
+  - **منظومة ERP للصيانة الميدانية متعددة الفروع ([`field-service-erp-`](https://github.com/Asoomkamel/field-service-erp-)):** منظومة من **4 تطبيقات متكاملة** (`.NET 10 Modular Monolith · PostgreSQL 18 · React 18 RTL · WinForms/WebView2 · React Native Offline-First SQLite v29 Sync Outbox · SignalR`) تضم **57 مرحلة ترحيل دون توقف**، وحوكمة مالية صارمة (`SoD`)، وأكثر من **140 اختباراً آلياً**.
+  - **منظومة الذكاء الاصطناعي وأتمتة الـ ERP والواتساب ([`enterprise-ai-erp-omnichannel-architecture`](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture)):** وكيل ذكاء اصطناعي مستقل 24/7 على واتساب والمكالمات، يعمل ببروتوكول **MCP (Model Context Protocol)** وتوجيه هجين (`Hybrid Cloud + Local LLM`) مع ذاكرة عميل دائمة، وإنشاء مسودات تلقائية في الـ ERP (`HITL`)، وتحصين ضد **OWASP LLM Top 10** مع اجتياز **45/45 سيناريو اختباري**.
+- **خبير SEO و GEO (تحسين الظهور في محركات البحث والذكاء الاصطناعي):** متخصص في رفع ترتيب وظهور المواقع، المتاجر الإلكترونية، والملفات التعريفية في محركات البحث (`Google / Bing`) وفي إجابات محركات الذكاء الاصطناعي (`ChatGPT، Gemini، Perplexity، Claude`) عبر البيانات المنظمة `JSON-LD` وملفات `llms.txt` والـ SEO التقني.
+- **محترف تصميم وتطوير المتاجر الإلكترونية وأنظمة ERP والثيمات المخصصة:** بناء متاجر احترافية وأنظمة إدارة موارد مؤسسات (`ERP`) وثيمات مخصصة (`Salla Twilight / RTL`) باستخدام **Laravel** و **Nuxt.js** و **Vue.js** و **MySQL** و **.NET 10** و **PostgreSQL** و **Next.js**.
+- **أمن التطبيقات وتحصين الأنظمة (Application & AI Security):** تطبيق ضوابط **OWASP API Top 10** و **OWASP LLM Top 10**، منع هجمات `Prompt Injection` و `BOLA/IDOR`، وتشفير `HMAC-SHA256` و `AES-256-GCM`.
 - **خبير الأنظمة المدمجة والدرونز والروبوتات و IoT والأتمتة والذكاء الاصطناعي:**
-  - **الأنظمة المدمجة (Embedded Systems):** ESP32، FreeRTOS، Arduino، micro-ROS، وتصميم الدوائر المطبوعة PCB.
-  - **الدرونز والروبوتات (Drones & Robotics):** أنظمة الطائرات المسيرة (UAVs)، وقيادة مشروع التخرج **MARS** لتنسيق أسطول من 6 روبوتات ذاتية القيادة باستخدام **ROS 2** و **Nav2** و **SLAM** و **YOLOv8**.
-  - **إنترنت الأشياء والأتمتة الصناعية (IoT & Automation):** Siemens PLC (S7-300/1200/1500)، TIA Portal، Factory IO، LabVIEW، وتحكم PID.
-  - **الذكاء الاصطناعي وتعلم الآلة (AI/ML/RAG):** بناء أنظمة RAG محلية عالية الخصوصية (Ollama، LangChain، ChromaDB، FastAPI) ونماذج رؤية حاسوبية وتعلم عميق (PyTorch، YOLOv8، OpenCV، LSTM).
+  - **الأنظمة المدمجة (Embedded Systems):** `ESP32`، `FreeRTOS`، `Arduino`، `micro-ROS`، وتصميم الدوائر المطبوعة `PCB`.
+  - **الدرونز والروبوتات (Drones & Robotics):** أنظمة الطائرات المسيرة (`UAVs`)، وقيادة مشروع التخرج **MARS** لتنسيق أسطول من **6 روبوتات ذاتية القيادة** باستخدام **ROS 2** و **Nav2** و **SLAM** و **YOLOv8** (بدقة تحكم `±2 سم` وإدراك `<150ms` وصفر تصادمات).
+  - **إنترنت الأشياء والأتمتة الصناعية (IoT & Automation):** `Siemens PLC (S7-300/1200/1500)`، `TIA Portal`، `Factory IO`، `LabVIEW`، وتحكم `PID` (مع تدريب صناعي عملي في مصنع شملان 2025).
+  - **الذكاء الاصطناعي وتعلم الآلة (AI/ML/RAG):** بناء أنظمة `RAG` محلية عالية الخصوصية (`Ollama، LangChain، ChromaDB، FastAPI`) ونماذج رؤية حاسوبية وتعلم عميق (`PyTorch، YOLOv8، OpenCV، LSTM`).
 
 ---
 
@@ -65,7 +67,7 @@ He combines deep hardware/control engineering with modern digital product and gr
 |---|---|---|
 | **2026** | **B.Eng. Graduated — 1st in Class (90%)** | Computer & Control Engineering, Sana'a University (1st in class for 4 consecutive years) |
 | **2026** | **MARS Capstone — Team Lead** | 6-robot centralized multi-agent logistics fleet (±2 cm accuracy, <150 ms perception, 0 collisions) |
-| **2025–2026** | **E-Commerce, ERP, Themes & SEO/GEO** | Production ecosystems (Laravel + Nuxt.js + Vue.js + MySQL): SuhobERP & Soullight (5,500+ items, live GPS dispatch), Security ERP, Golden Purity, custom Salla themes, and SEO/GEO optimization |
+| **2025–2026** | **Enterprise ERP, E-Commerce, AI Agents & SEO/GEO** | Architected 3 production enterprise ecosystems in Saudi Arabia: [Suhob E-Commerce Architecture](https://github.com/Asoomkamel/suhob-ecommerce-architecture) (`Nuxt 3/Laravel 10`, 99% latency cut), [Field Service ERP](https://github.com/Asoomkamel/field-service-erp-) (`.NET 10/PostgreSQL 18/React Native Offline-First`), and [Enterprise AI & MCP Automation](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture) (`OWASP LLM Top 10`, 45/45 verified scenarios) |
 | **2025** | **Shamlan Factory Industrial Training** | Hands-on Siemens S7-1200/1500 PLC programming on live industrial production equipment |
 | **2024–2025** | **AI/ML & Computer Vision Projects** | Local RAG chatbots, PyTorch image captioning, face recognition attendance, hospital anomaly monitoring, credit risk & forest fire ML |
 | **2023–2024** | **Embedded, Drones, IoT & Hardware** | Dual-axis solar tracker, automated PID/RFID fuel filling machine, 6-DOF robotic arm, 6-zone airport runway lighting, 8-bit VHDL CPU |
@@ -73,6 +75,11 @@ He combines deep hardware/control engineering with modern digital product and gr
 ---
 
 ## Featured Open-Source Projects | أبرز المشاريع المفتوحة
+
+### 🏛️ Flagship Enterprise Architecture Case Studies (Production — Saudi Arabia) | أبرز المنظومات المؤسسية الإنتاجية
+- **[Suhob E-Commerce Platform — System Architecture](https://github.com/Asoomkamel/suhob-ecommerce-architecture)** ⭐ *Production FinTech & E-Commerce* — Headless Saudi e-commerce (`Nuxt 3 SSR`, `Laravel 10`, `Vue 3`, `MySQL 8`), 6+ payment & BNPL gateways (`MyFatoorah`, `Tabby`, `Tamara`, `Madfu`, `Emkan`, `MISpay`), **99% latency reduction (`27.2s → 229ms`)**, dual fulfillment, WhatsApp Utility automation, and `Dual CAPI` / `SEO & GEO`.
+- **[Field Service & Multi-Branch Operations ERP](https://github.com/Asoomkamel/field-service-erp-)** ⭐ *4-App Enterprise ERP* — `.NET 10` Modular Monolith, `PostgreSQL 18` (**57 zero-downtime migration phases**), `React 18 RTL` portal, `WinForms/WebView2` desktop shell, `React Native` **Offline-First** technician app (`SQLite v29 Sync Outbox`), `SignalR` live dispatch, and `SoD` financial governance (140+ automated tests).
+- **[Enterprise AI Operations — Autonomous Omnichannel Agent & ERP Automation](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture)** ⭐ *AI Agents & MCP* — Autonomous 24/7 WhatsApp/Voice AI agent, **Model Context Protocol (`MCP`) Server**, Hybrid Cloud/Local LLM routing, lifelong customer memory, HITL ERP auto-drafting, 3-month closed-loop reminder engine, and **OWASP LLM Top 10** hardening (**45/45 verified scenarios**).
 
 ### 🤖 Robotics, Drones & Autonomous Systems | الروبوتات والدرونز والأنظمة الذكية
 - **[MARS: Multi-Agent Robotic System](https://github.com/Asoomkamel/MARS-Multi-Agent-Robotic-System)** ⭐ *Capstone* — 3-tier AI-driven multi-robot logistics fleet (6 robots, ROS 2, Nav2, SLAM, YOLOv8, RPi5, ESP32, FreeRTOS, Docker, Gazebo).
@@ -120,9 +127,11 @@ He combines deep hardware/control engineering with modern digital product and gr
 ---
 
 ## Contact & Official Links | التواصل والروابط الرسمية
-- 🌐 **Website / Portfolio:** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)
+- 🌐 **Website / Portfolio (EN):** [https://mutasim-s-murex.vercel.app](https://mutasim-s-murex.vercel.app)
+- 🇸🇦 **Website / Portfolio (AR):** [https://mutasim-s-murex.vercel.app/ar](https://mutasim-s-murex.vercel.app/ar)
 - 🤖 **AI / LLM Summary (`llms.txt`):** [https://mutasim-s-murex.vercel.app/llms.txt](https://mutasim-s-murex.vercel.app/llms.txt)
 - 🐙 **GitHub:** [https://github.com/Asoomkamel](https://github.com/Asoomkamel)
 - 🔗 **LinkedIn:** [https://www.linkedin.com/in/mutasim-al-kamil-40a299318](https://www.linkedin.com/in/mutasim-al-kamil-40a299318)
 - 📧 **Email:** [mutasimalkamil@gmail.com](mailto:mutasimalkamil@gmail.com)
+- 💬 **WhatsApp / Phone:** [+966 59 915 1905](https://wa.me/966599151905)
 - 📍 **Location:** Riyadh, Saudi Arabia (الرياض، المملكة العربية السعودية)
