@@ -48,6 +48,17 @@ He combines deep hardware/control engineering with modern digital product and gr
 
 ---
 
+## Peer-Reviewed Scientific Publication | النشر العلمي المحكّم
+
+- **Title (EN):** *MARS: A Three-Tier ROS 2 Multi-Robot Service System with YOLO-RGB-D Semantic Navigation and Dual ESP32 Embedded Control*
+- **Title (AR):** *منظومة MARS الروبوتية متعددة الوكلاء: بنية ثلاثية الطبقات قائمة على ROS 2 مع ملاحة دلالية باستخدام YOLO وبيانات لون المشهد والعمق (RGB-D) وتحكم مدمج مزدوج بوحدات ESP32*
+- **Authors:** **Mutasim Makin Al-Kamil (المؤلف الأول — معتصم مكين الكامل)**, Abdulraqib Abdo Asaad — *Sana'a University*
+- **Journal:** *University of Science and Technology Journal for Engineering and Technology (`USTJET`)* — ISSN `2959-3166`, Vol. 4, Issue 2, pp. 39–68 (`2026-12-26`)
+- **DOI:** [`10.59222/ustjet.4.2.3`](https://doi.org/10.59222/ustjet.4.2.3) · **[Read Paper (USTJET)](https://journals.ust.edu.ye/USTJET/article/view/464)** · **[Download PDF](https://journals.ust.edu.ye/USTJET/article/download/464/174)**
+- **Key Verified Experimental Results:** **100%** simulation success & **89%** physical hardware success (S1/S2), **0** inter-robot collisions, `6.2 ± 1.8 s` deadlock recovery, statistically significant elimination of mid-task battery failures ($\chi^2 = 4.29$, $p = 0.038$, `<4%` overhead), and jitter-free motor control via `ESP-IDF` dual-core `FreeRTOS` partitioning.
+
+---
+
 ## Core Technical Skills & Expertise | المهارات والخبرات الاحترافية
 
 | Domain / المجال | Technologies & Capabilities |
@@ -65,6 +76,7 @@ He combines deep hardware/control engineering with modern digital product and gr
 
 | Year | Milestone | Details |
 |---|---|---|
+| **Dec 2026** | **Peer-Reviewed Paper Published (First Author)** | *USTJET* Vol. 4(2), pp. 39–68 ([DOI: `10.59222/ustjet.4.2.3`](https://doi.org/10.59222/ustjet.4.2.3)) — MARS Three-Tier ROS 2 Multi-Robot System with YOLO-RGB-D & Dual ESP32 |
 | **2026** | **B.Eng. Graduated — 1st in Class (90%)** | Computer & Control Engineering, Sana'a University (1st in class for 4 consecutive years) |
 | **2026** | **MARS Capstone — Team Lead** | 6-robot centralized multi-agent logistics fleet (±2 cm accuracy, <150 ms perception, 0 collisions) |
 | **2025–2026** | **Enterprise ERP, E-Commerce, AI Agents & SEO/GEO** | Architected 3 production enterprise ecosystems in Saudi Arabia: [Suhob E-Commerce Architecture](https://github.com/Asoomkamel/suhob-ecommerce-architecture) (`Nuxt 3/Laravel 10`, 99% latency cut), [Field Service ERP](https://github.com/Asoomkamel/field-service-erp-) (`.NET 10/PostgreSQL 18/React Native Offline-First`), and [Enterprise AI & MCP Automation](https://github.com/Asoomkamel/enterprise-ai-erp-omnichannel-architecture) (`OWASP LLM Top 10`, 45/45 verified scenarios) |
