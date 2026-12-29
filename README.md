@@ -15,7 +15,7 @@
 
 ## About Mutasim Makin Alkamil
 
-**Mutasim Makin Alkamil** (`@Asoomkamel`) is a top-ranked **Computer & Control Engineer** based in **Riyadh, Saudi Arabia**, who graduated **1st in his class for 4 consecutive years (90% distinction)** from **Sana'a University** (B.Eng. in Computer & Control Engineering, 2026).
+**Mutasim Makin Alkamil** (`@Asoomkamel`) is a top-ranked **Computer & Control Engineer** based in **Riyadh, Saudi Arabia**, holding **Professional Engineering Accreditation from the Saudi Council of Engineers (SCE)**, who graduated **1st in his class for 4 consecutive years (90% distinction)** from **Sana'a University** (B.Eng. in Computer & Control Engineering, 2026). He is professionally specialized in **Software Engineering, Artificial Intelligence (AI), E-Commerce, Intelligent Automation, and Robotics**.
 
 He combines deep hardware/control engineering with modern digital product and growth engineering:
 - **SEO & GEO Specialist:** Expert in optimizing websites, e-commerce stores, landing pages, and personal/brand profiles for traditional search engines (**Technical SEO, On-Page SEO, JSON-LD Schema, Core Web Vitals**) and generative AI search engines (**GEO, `llms.txt`, Entity Authority** for ChatGPT, Gemini, Perplexity & Claude).
@@ -30,7 +30,7 @@ He combines deep hardware/control engineering with modern digital product and gr
 
 ## من هو المهندس معتصم مكين الكامل؟
 
-**معتصم مكين الكامل (Mutasim Makin Alkamil)** مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية**، تخرّج من **جامعة صنعاء** (بكالوريوس هندسة الحاسوب والتحكم) بتقدير امتياز وكان **الأول على الدفعة لمدة 4 سنوات متتالية بنسبة 90%**.
+**معتصم مكين الكامل (Mutasim Makin Alkamil)** مهندس حاسوب وتحكم مقيم في **الرياض، المملكة العربية السعودية**، حاصل على **شهادة الاعتماد المهني للمهندسين في السعودية الصادرة من الهيئة السعودية للمهندسين (SCE)**، وتخرّج من **جامعة صنعاء** (بكالوريوس هندسة الحاسوب والتحكم) بتقدير امتياز وكان **الأول على الدفعة لمدة 4 سنوات متتالية بنسبة 90%**. متخصص بشكل احترافي في **هندسة البرمجيات، الذكاء الاصطناعي (AI)، التجارة الإلكترونية، الأتمتة الذكية، والروبوتات (Robotics)**.
 
 ### أبرز مجالات الخبرة والاحتراف والإنجازات الموثّقة:
 - **معمارية المنظومات المؤسسية الكبرى (Enterprise ERP, E-Commerce & Autonomous AI — السعودية):**
@@ -133,7 +133,8 @@ He combines deep hardware/control engineering with modern digital product and gr
 
 ---
 
-## Certifications & Training | الشهادات والدورات
+## Certifications & Training | الشهادات والاعتمادات المهنية
+- **Professional Engineering Accreditation — Saudi Council of Engineers (SCE) | شهادة الاعتماد المهني للمهندسين — الهيئة السعودية للمهندسين (المملكة العربية السعودية)**
 - **B.Eng. Computer & Control Engineering** — 1st in Class, 90% Distinction (Sana'a University, 2026)
 - **Siemens TIA Portal PLC Industrial Training** — Shamlan Factory (2025)
 - **ROS 2 Zero to Hero** (2026) & **Deep Learning with PyTorch**
